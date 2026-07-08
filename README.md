@@ -1,8 +1,5 @@
 # Olá! Eu sou Bruno Araujo Martins 
 <p align="center">
-  Desenvolvedor web
-
----
 
 ![](./profile-3d-contrib/profile-gitblock.svg)
 
